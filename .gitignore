@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.manifest
+*.spec.bak
+
+# 本地运行数据与配置（含网络地址、账号信息）
+sessions.json
+config.json
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
