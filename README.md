@@ -120,8 +120,10 @@ R1 STUDIO AGENT 不是一个聊天窗口，而是一个**能调用真实工具�
 
 ### 路径 A：直接用（最快，30 秒）
 
-1. 打开 [`bin/`](bin/) 目录，双击 `DGX-R1-Agent-Studio-Setup-v1.2.0.exe` 一路下一步（带卸载项）；
-   或双击 `DGX-R1-Agent-Studio_免安装单文件.exe` 绿色运行。
+1. 前往 [Releases v1.2.0](https://github.com/lemonbaby2/R1-Studio-Agent/releases/tag/v1.2.0) 下载：
+   - `DGX-R1-Agent-Studio-Setup-v1.2.0.exe`（安装版，带卸载项，一路下一步）
+   - `R1-Portable.exe`（免安装单文件，绿色运行）
+   - `R1-Demo-2min.mp4`（2 分钟产品展示视频，含字幕与国语旁白）
 2. 前置条件：内网已有一台跑 Ollama 的 DGX，并拉取模型：
    ```bash
    ollama pull qwen3-coder:30b
@@ -189,8 +191,7 @@ R1-Studio-Agent/
 ├── docs/                      # 部署教程、架构设计、验收记录、依赖清单
 ├── assets/charts/             # 10 张 seaborn 性能可视化图
 ├── assets/screenshots/        # 真实界面与实测证据截图
-├── demo/                      # 2 分钟产品展示视频（含字幕与国语旁白）
-└── bin/                       # 可直接运行的安装版 / 免安装版 exe
+└── (Releases v1.2.0)          # 安装版 exe / 免安装版 exe / 2 分钟演示视频
 ```
 
 ## 六、复跑测试
